@@ -6,10 +6,10 @@ lead: Công thức, topping, trân châu nấu dư, giờ tan học đông ngh�
 slug: kinh-nghiem-quan-ly-quan-tra-sua
 keyword: quản lý quán trà sữa
 datePublished: 2026-11-20
-dateModified: 2026-11-20
+dateModified: 2026-12-02
 related:
-  - cach-tinh-gia-von-ly-ca-phe
-  - chong-that-thoat-khi-giao-ca
+  - cach-tinh-gia-von-ly-tra-sua
+  - mo-quan-tra-sua-nho-can-bao-nhieu-von
   - phan-mem-quan-ly-quan-cafe
 faq:
   - q: Topping có nên tính giá vốn riêng không?
@@ -20,7 +20,7 @@ faq:
     a: Được. Cách bán gần giống nhau, gồm món nhiều size, topping, ghi chú ít đường ít đá, đơn mang đi và app giao đồ ăn.
 ---
 
-Quán trà sữa nhìn đơn giản: vài loại trà, vài loại topping, khách trẻ, bán nhanh. Nhưng chính sự đơn giản đó làm nhiều chủ quán chủ quan. Mỗi ly có 6–8 thành phần, topping hư nhanh, giờ cao điểm dồn vào lúc tan học, tan làm. Không quản lý chặt, quán đông khách mà vẫn không có lãi.
+Quán trà sữa nhìn đơn giản: vài loại trà, vài loại topping, khách trẻ, bán nhanh. Nhưng chính sự đơn giản đó làm nhiều chủ quán chủ quan. Mỗi ly có 6–8 thành phần, topping hư nhanh, giờ cao điểm dồn vào lúc tan học, tan làm. Không quản lý chặt, quán đông khách mà vẫn không có lãi. Nếu bạn đang tìm công cụ để làm những việc dưới đây, xem [phần mềm quản lý quán cafe, trà sữa](/nganh/phan-mem-quan-ly-quan-cafe).
 
 Các con số trong bài là **ví dụ minh họa**. Hãy thay bằng giá nhập và định lượng thật ở quán bạn.
 
@@ -52,7 +52,7 @@ Ví dụ minh họa: trà sữa trân châu size M
 
 Cộng hao hụt 7% (trà, trân châu bỏ cuối ngày): khoảng **9.300đ**. Bán 30.000đ, tỷ lệ giá vốn khoảng **31%**.
 
-Cách quy đổi giá nhập về giá mỗi gam, mỗi ml có trong bài [cách tính giá vốn ly cà phê](/kien-thuc/cach-tinh-gia-von-ly-ca-phe). Cách làm áp dụng y hệt cho trà sữa.
+Cách tính từng dòng, size L và từng topping có trong bài [cách tính giá vốn ly trà sữa](/kien-thuc/cach-tinh-gia-von-ly-tra-sua). Đang chuẩn bị mở quán? Đọc [mở quán trà sữa nhỏ cần chuẩn bị gì, bao nhiêu vốn](/kien-thuc/mo-quan-tra-sua-nho-can-bao-nhieu-von).
 
 ## 3. Quản lý topping như một món riêng
 

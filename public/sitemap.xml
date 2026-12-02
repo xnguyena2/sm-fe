@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sodientu.com/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://sodientu.com/huong-dan</loc>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://sodientu.com/kien-thuc</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://sodientu.com/nganh/phan-mem-quan-ly-cho-thue</loc>
@@ -73,12 +73,24 @@
     <lastmod>2026-11-20</lastmod>
   </url>
   <url>
+    <loc>https://sodientu.com/kien-thuc/app-chot-ca-quan-cafe</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sodientu.com/kien-thuc/app-ghi-no-khach-hang</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://sodientu.com/kien-thuc/cach-chon-phan-mem-quan-ly-ban-hang</loc>
     <lastmod>2026-11-20</lastmod>
   </url>
   <url>
     <loc>https://sodientu.com/kien-thuc/cach-dinh-gia-ban-san-pham</loc>
     <lastmod>2026-11-20</lastmod>
+  </url>
+  <url>
+    <loc>https://sodientu.com/kien-thuc/cach-ghi-so-thu-chi-quan-nho</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://sodientu.com/kien-thuc/cach-kiem-kho-cuoi-thang</loc>
@@ -90,7 +102,11 @@
   </url>
   <url>
     <loc>https://sodientu.com/kien-thuc/cach-tinh-gia-von-ly-ca-phe</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sodientu.com/kien-thuc/cach-tinh-gia-von-ly-tra-sua</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://sodientu.com/kien-thuc/cach-tinh-loi-nhuan-quan-an</loc>
@@ -118,7 +134,11 @@
   </url>
   <url>
     <loc>https://sodientu.com/kien-thuc/kinh-nghiem-quan-ly-quan-tra-sua</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sodientu.com/kien-thuc/mo-quan-tra-sua-nho-can-bao-nhieu-von</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://sodientu.com/kien-thuc/mo-tiem-tap-hoa-can-chuan-bi-gi</loc>

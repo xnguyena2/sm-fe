@@ -6,7 +6,7 @@ lead: Tính từng gam cà phê, từng ml sữa, cộng ly, đá, hao hụt, r�
 slug: cach-tinh-gia-von-ly-ca-phe
 keyword: cách tính giá vốn ly cà phê
 datePublished: 2026-11-20
-dateModified: 2026-11-20
+dateModified: 2026-12-02
 related:
   - phan-mem-quan-ly-quan-cafe
   - cach-chon-phan-mem-quan-ly-ban-hang
@@ -123,7 +123,7 @@ Nhiều quán đồ uống tham khảo tỷ lệ giá vốn khoảng 25–35%. �
 
 ## Đừng quên size và topping
 
-Mỗi size là một công thức riêng. Ly L không chỉ "nhiều hơn một chút" mà thường dùng thêm cà phê, thêm sữa, ly to hơn. Topping (trân châu, kem muối, thạch) cũng nên có giá vốn riêng.
+Mỗi size là một công thức riêng. Ly L không chỉ "nhiều hơn một chút" mà thường dùng thêm cà phê, thêm sữa, ly to hơn. Topping (trân châu, kem muối, thạch) cũng nên có giá vốn riêng. Quán có bán trà sữa xem thêm [cách tính giá vốn ly trà sữa](/kien-thuc/cach-tinh-gia-von-ly-tra-sua), có ví dụ từng topping.
 
 Ví dụ minh họa: giả sử bạc xỉu size L dùng 14 g cà phê, 50 g sữa đặc, 90 ml sữa tươi và ly lớn 1.500đ. Giá vốn khoảng 13.000đ. Nếu ly L chỉ đắt hơn ly M 5.000đ, tỷ lệ giá vốn của ly L đã cao hơn ly M.
 
